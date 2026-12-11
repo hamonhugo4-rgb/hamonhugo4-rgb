@@ -10,12 +10,12 @@
  
 ## 🧑‍💻 À propos de moi
  
-- 🔭 Je travaille actuellement sur **[nom de ton projet]**
-- 🌱 J'apprends en ce moment **[techno / langage]**
-- 👯 Je cherche à collaborer sur des **projets open source**
-- 💬 Parle-moi de **[tes sujets favoris]**
+
+- Je m'appelle hugo hamon
+- je suis en Bachelor à l'IIM school of technology
+- je suis fan de jeux vidéo ,nouvelle technologie et de volley
 - 📫 Me contacter : **[hamonhugo4@gmail.com](mailto:hamonhugo4@gmail.com)** ou sur **[LinkedIn](https://www.linkedin.com/in/hugo-hamon-a96701369/)**
-- ⚡ Fun fact : **[une anecdote sur toi]**
+
  
 ---
  
@@ -26,7 +26,7 @@
 </p>
  
 **Front-end :** HTML · CSS · JavaScript · TypeScript · Next.js<br>
-**Back-end :** PHP · Symfony · SQL<br>
+**Back-end :** PHP · Symfony · SQL · Python <br>
 **CMS :** WordPress
  
 ---
@@ -48,9 +48,8 @@
  
 | Projet | Description | Stack |
 |--------|-------------|-------|
-| [Projet 1](https://github.com/hamonhugo4-rgb/) | Courte description du projet | `Next.js` `TypeScript` |
-| [Projet 2](https://github.com/hamonhugo4-rgb/) | Courte description du projet | `Symfony` `PHP` `SQL` |
-| [Projet 3](https://github.com/hamonhugo4-rgb/) | Courte description du projet | `WordPress` |
+| [carte à collectionner elden ring](https://github.com/hamonhugo4-rgb/) | site de carte à collectionner elden ring avec authentification ,base de donnée sql et utilisation de l'api elden ring | `php` `sql` |
+| [Bap pas à pas l'enfant](https://github.com/hamonhugo4-rgb/) | refonte du site d'une association Pas à pas l'enfant sur wordpress avec connection avec base de donnée airtable | `WordPress` |
  
 ---
  
