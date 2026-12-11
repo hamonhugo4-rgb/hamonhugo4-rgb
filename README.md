@@ -1,16 +1,65 @@
-## Hi there 👋
-
-<!--
-**hamonhugo4-rgb/hamonhugo4-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1 align="center">Salut, moi c'est Hugo 👋</h1>
+<h3 align="center">Développeur passionné · J'aime créer, apprendre et partager</h3>
+ 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hamonhugo4-rgb&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="Vues du profil" />
+  <a href="https://github.com/hamonhugo4-rgb?tab=followers"><img src="https://img.shields.io/github/followers/hamonhugo4-rgb?label=Followers&style=flat&color=blue" alt="Followers" /></a>
+</p>
+ 
+---
+ 
+## 🧑‍💻 À propos de moi
+ 
+- 🔭 Je travaille actuellement sur **[nom de ton projet]**
+- 🌱 J'apprends en ce moment **[techno / langage]**
+- 👯 Je cherche à collaborer sur des **projets open source**
+- 💬 Parle-moi de **[tes sujets favoris]**
+- 📫 Me contacter : **[hamonhugo4@gmail.com](mailto:hamonhugo4@gmail.com)** ou sur **[LinkedIn](https://www.linkedin.com/in/hugo-hamon-a96701369/)**
+- ⚡ Fun fact : **[une anecdote sur toi]**
+ 
+---
+ 
+## 🛠️ Langages & outils
+ 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,mysql,nextjs,symfony,wordpress&perline=9" alt="Compétences" />
+</p>
+ 
+**Front-end :** HTML · CSS · JavaScript · TypeScript · Next.js<br>
+**Back-end :** PHP · Symfony · SQL<br>
+**CMS :** WordPress
+ 
+---
+ 
+## 📊 Statistiques GitHub
+ 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hamonhugo4-rgb&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Stats GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamonhugo4-rgb&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés" />
+</p>
+ 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hamonhugo4-rgb&theme=tokyonight&hide_border=true&locale=fr" alt="Série de contributions" />
+</p>
+ 
+---
+ 
+## 🚀 Projets mis en avant
+ 
+| Projet | Description | Stack |
+|--------|-------------|-------|
+| [Projet 1](https://github.com/hamonhugo4-rgb/) | Courte description du projet | `Next.js` `TypeScript` |
+| [Projet 2](https://github.com/hamonhugo4-rgb/) | Courte description du projet | `Symfony` `PHP` `SQL` |
+| [Projet 3](https://github.com/hamonhugo4-rgb/) | Courte description du projet | `WordPress` |
+ 
+---
+ 
+## 🤝 Me retrouver
+ 
+<p align="left">
+  <a href="https://www.linkedin.com/in/hugo-hamon-a96701369/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hamonhugo4@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+ 
+<p align="center"><i>Merci de ta visite ! N'hésite pas à laisser une ⭐ sur mes projets.</i></p>
+ 
