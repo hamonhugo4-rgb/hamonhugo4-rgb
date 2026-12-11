@@ -1,5 +1,5 @@
 <h1 align="center">Salut, moi c'est Hugo 👋</h1>
-<h3 align="center">Développeur passionné · J'aime créer, apprendre et partager</h3>
+<h3 align="center">Développeur web · Étudiant en Bachelor à l'IIM School of Technology</h3>
  
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamonhugo4-rgb&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="Vues du profil" />
@@ -10,23 +10,21 @@
  
 ## 🧑‍💻 À propos de moi
  
-
-- Je m'appelle hugo hamon
-- je suis en Bachelor à l'IIM school of technology
-- je suis fan de jeux vidéo ,nouvelle technologie et de volley
+- 👤 Je m'appelle **Hugo Hamon**
+- 🎓 Je suis en **Bachelor à l'IIM School of Technology**
+- 🎮 Fan de **jeux vidéo**, de **nouvelles technologies** et de **volley** 🏐
 - 📫 Me contacter : **[hamonhugo4@gmail.com](mailto:hamonhugo4@gmail.com)** ou sur **[LinkedIn](https://www.linkedin.com/in/hugo-hamon-a96701369/)**
-
  
 ---
  
 ## 🛠️ Langages & outils
  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,mysql,nextjs,symfony,wordpress&perline=9" alt="Compétences" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,mysql,python,nextjs,symfony,wordpress&perline=10" alt="Compétences" />
 </p>
  
 **Front-end :** HTML · CSS · JavaScript · TypeScript · Next.js<br>
-**Back-end :** PHP · Symfony · SQL · Python <br>
+**Back-end :** PHP · Symfony · SQL · Python<br>
 **CMS :** WordPress
  
 ---
@@ -48,8 +46,8 @@
  
 | Projet | Description | Stack |
 |--------|-------------|-------|
-| [carte à collectionner elden ring](https://github.com/hamonhugo4-rgb/) | site de carte à collectionner elden ring avec authentification ,base de donnée sql et utilisation de l'api elden ring | `php` `sql` |
-| [Bap pas à pas l'enfant](https://github.com/hamonhugo4-rgb/) | refonte du site d'une association Pas à pas l'enfant sur wordpress avec connection avec base de donnée airtable | `WordPress` |
+| [🃏 Cartes à collectionner Elden Ring](https://github.com/hamonhugo4-rgb/) | Site de cartes à collectionner Elden Ring avec authentification, base de données SQL et utilisation de l'API Elden Ring | `PHP` `SQL` |
+| [🤝 BAP – Pas à pas l'enfant](https://github.com/hamonhugo4-rgb/) | Refonte du site de l'association *Pas à pas l'enfant* sous WordPress, connecté à une base de données Airtable | `WordPress` `Airtable` |
  
 ---
  
@@ -61,4 +59,3 @@
 </p>
  
 <p align="center"><i>Merci de ta visite ! N'hésite pas à laisser une ⭐ sur mes projets.</i></p>
- 
